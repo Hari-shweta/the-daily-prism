@@ -1,0 +1,636 @@
+[
+  {
+    "id": 1,
+    "date": "2026-11-25",
+    "title": "First Light",
+    "gridSize": 8,
+    "par": 2,
+    "tray": { "mirror": 4, "splitter": 0 },
+    "emitter": { "row": 6, "col": 1, "dir": "E" },
+    "receiver": { "row": 1, "col": 1 },
+    "coins": [
+      { "id": "c1", "row": 6, "col": 3 },
+      { "id": "c2", "row": 4, "col": 6 },
+      { "id": "c3", "row": 1, "col": 4 }
+    ],
+    "walls": [
+      { "row": 6, "col": 7 },
+      { "row": 3, "col": 3 },
+      { "row": 0, "col": 6 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 2,
+    "date": "2026-11-26",
+    "title": "Newton's Prism",
+    "gridSize": 8,
+    "par": 2,
+    "tray": { "mirror": 3, "splitter": 1 },
+    "emitter": { "row": 1, "col": 0, "dir": "E", "color": "white" },
+    "receivers": [
+      { "id": "r-red", "row": 1, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 6, "col": 7, "color": "blue" }
+    ],
+    "coins": [
+      { "id": "c1", "row": 1, "col": 2, "color": "white" },
+      { "id": "c2", "row": 1, "col": 6, "color": "red" },
+      { "id": "c3", "row": 3, "col": 4, "color": "blue" }
+    ],
+    "walls": [
+      { "row": 7, "col": 4 },
+      { "row": 3, "col": 7 },
+      { "row": 5, "col": 2 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 3,
+    "date": "2026-11-27",
+    "title": "The Violet Junction",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 3, "splitter": 2 },
+    "emitters": [
+      { "row": 1, "col": 0, "dir": "E", "color": "red" },
+      { "row": 6, "col": 7, "dir": "W", "color": "blue" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 1, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 6, "col": 0, "color": "blue" },
+      { "id": "r-purple", "row": 4, "col": 7, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 3, "col": 4 },
+      { "row": 3, "col": 3 },
+      { "row": 2, "col": 1 },
+      { "row": 5, "col": 6 }
+    ],
+    "combiners": [
+      { "row": 4, "col": 4, "dir": "E" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 4,
+    "date": "2026-11-28",
+    "title": "Wavelength & Glass",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 1, "dichroic": 1 },
+    "emitters": [
+      { "row": 4, "col": 0, "dir": "E", "color": "red" },
+      { "row": 0, "col": 2, "dir": "S", "color": "blue" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 4, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 1, "col": 7, "color": "blue" },
+      { "id": "r-purple", "row": 7, "col": 3, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 0, "col": 5 },
+      { "row": 2, "col": 3 },
+      { "row": 6, "col": 6 }
+    ],
+    "windows": [
+      { "row": 6, "col": 3, "kind": "polarizer-v" },
+      { "row": 1, "col": 6, "kind": "filter-blue" }
+    ],
+    "combiners": [
+      { "row": 4, "col": 2, "dir": "E" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 5,
+    "date": "2026-11-29",
+    "title": "Grand Prism Finale",
+    "gridSize": 8,
+    "par": 5,
+    "tray": { "mirror": 0, "splitter": 3, "grating": 1, "retro": 1 },
+    "emitter": { "row": 3, "col": 0, "dir": "E", "color": "white" },
+    "receivers": [
+      { "id": "r-white", "row": 3, "col": 7, "color": "white" },
+      { "id": "r-blue", "row": 1, "col": 0, "color": "blue" },
+      { "id": "r-red", "row": 7, "col": 2, "color": "red" },
+      { "id": "r-purple", "row": 7, "col": 4, "color": "purple" }
+    ],
+    "coins": [
+      { "id": "c1", "row": 1, "col": 5, "color": "blue" }
+    ],
+    "walls": [
+      { "row": 0, "col": 2 },
+      { "row": 1, "col": 7 },
+      { "row": 5, "col": 7 }
+    ],
+    "windows": [
+      { "row": 3, "col": 4, "kind": "bridge" }
+    ],
+    "combiners": [
+      { "row": 5, "col": 4, "dir": "S" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 6,
+    "date": "2026-11-30",
+    "title": "Newton's Refraction",
+    "gridSize": 8,
+    "par": 2,
+    "tray": { "mirror": 3, "splitter": 1 },
+    "emitter": { "row": 1, "col": 0, "dir": "E", "color": "white" },
+    "receivers": [
+      { "id": "r-red", "row": 1, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 6, "col": 7, "color": "blue" }
+    ],
+    "coins": [
+      { "id": "c1", "row": 1, "col": 2, "color": "white" },
+      { "id": "c2", "row": 1, "col": 6, "color": "red" },
+      { "id": "c3", "row": 3, "col": 4, "color": "blue" }
+    ],
+    "walls": [
+      { "row": 7, "col": 4 },
+      { "row": 3, "col": 7 },
+      { "row": 5, "col": 2 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 7,
+    "date": "2026-12-01",
+    "title": "Spectral Echo",
+    "gridSize": 8,
+    "par": 2,
+    "tray": { "mirror": 3, "splitter": 1 },
+    "emitter": { "row": 2, "col": 7, "dir": "W", "color": "white" },
+    "receivers": [
+      { "id": "r-red", "row": 2, "col": 0, "color": "red" },
+      { "id": "r-blue", "row": 6, "col": 0, "color": "blue" }
+    ],
+    "coins": [
+      { "id": "c1", "row": 2, "col": 2, "color": "red" },
+      { "id": "c2", "row": 4, "col": 4, "color": "blue" },
+      { "id": "c3", "row": 6, "col": 2, "color": "blue" }
+    ],
+    "walls": [
+      { "row": 7, "col": 4 },
+      { "row": 4, "col": 6 },
+      { "row": 0, "col": 2 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 8,
+    "date": "2026-12-02",
+    "title": "Polarized Slit",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 4, "splitter": 0 },
+    "emitter": { "row": 7, "col": 4, "dir": "N", "color": "amber" },
+    "receiver": { "row": 1, "col": 0 },
+    "coins": [
+      { "id": "c1", "row": 5, "col": 4 },
+      { "id": "c2", "row": 2, "col": 7 },
+      { "id": "c3", "row": 1, "col": 2 }
+    ],
+    "walls": [
+      { "row": 2, "col": 4 },
+      { "row": 2, "col": 6 },
+      { "row": 3, "col": 6 },
+      { "row": 0, "col": 3 }
+    ],
+    "windows": [
+      { "row": 6, "col": 4, "kind": "polarizer-v" },
+      { "row": 4, "col": 5, "kind": "polarizer-h" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 9,
+    "date": "2026-12-03",
+    "title": "Twin Pendulum",
+    "gridSize": 8,
+    "par": 2,
+    "tray": { "mirror": 3, "splitter": 1 },
+    "emitter": { "row": 3, "col": 0, "dir": "E" },
+    "receiver": { "row": 0, "col": 6 },
+    "coins": [
+      { "id": "c1", "row": 3, "col": 2 },
+      { "id": "c2", "row": 6, "col": 5 },
+      { "id": "c3", "row": 3, "col": 5 }
+    ],
+    "walls": [
+      { "row": 3, "col": 7 },
+      { "row": 7, "col": 3 },
+      { "row": 1, "col": 3 }
+    ],
+    "fixedMirrors": [
+      { "row": 3, "col": 6, "orientation": "/" }
+    ]
+  },
+  {
+    "id": 10,
+    "date": "2026-12-04",
+    "title": "Chromatic Gate",
+    "gridSize": 8,
+    "par": 2,
+    "tray": { "mirror": 2, "splitter": 2 },
+    "emitter": { "row": 0, "col": 0, "dir": "E", "color": "white" },
+    "receivers": [
+      { "id": "r-red", "row": 0, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 5, "col": 7, "color": "blue" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 3, "col": 5 },
+      { "row": 7, "col": 2 }
+    ],
+    "windows": [
+      { "row": 0, "col": 5, "kind": "filter-red" },
+      { "row": 5, "col": 4, "kind": "filter-blue" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 11,
+    "date": "2026-12-05",
+    "title": "The Violet Junction",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 3, "splitter": 2 },
+    "emitters": [
+      { "row": 1, "col": 0, "dir": "E", "color": "red" },
+      { "row": 6, "col": 7, "dir": "W", "color": "blue" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 1, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 6, "col": 0, "color": "blue" },
+      { "id": "r-purple", "row": 4, "col": 7, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 3, "col": 4 },
+      { "row": 3, "col": 3 },
+      { "row": 2, "col": 1 },
+      { "row": 5, "col": 6 }
+    ],
+    "combiners": [
+      { "row": 4, "col": 4, "dir": "E" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 12,
+    "date": "2026-12-06",
+    "title": "Dichroic Separation",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 1, "dichroic": 1 },
+    "emitters": [
+      { "row": 4, "col": 0, "dir": "E", "color": "red" },
+      { "row": 0, "col": 2, "dir": "S", "color": "blue" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 4, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 1, "col": 7, "color": "blue" },
+      { "id": "r-purple", "row": 7, "col": 3, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 0, "col": 5 },
+      { "row": 2, "col": 3 },
+      { "row": 6, "col": 6 }
+    ],
+    "combiners": [
+      { "row": 4, "col": 2, "dir": "E" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 13,
+    "date": "2026-12-07",
+    "title": "Chromatic Crosswalk",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 2 },
+    "emitters": [
+      { "row": 3, "col": 0, "dir": "E", "color": "red" },
+      { "row": 0, "col": 4, "dir": "S", "color": "blue" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 3, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 7, "col": 4, "color": "blue" },
+      { "id": "r-purple", "row": 7, "col": 2, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 5, "col": 2 },
+      { "row": 1, "col": 2 }
+    ],
+    "windows": [
+      { "row": 3, "col": 4, "kind": "bridge" }
+    ],
+    "combiners": [
+      { "row": 6, "col": 2, "dir": "S" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 14,
+    "date": "2026-12-08",
+    "title": "The Meridian Split",
+    "gridSize": 8,
+    "par": 2,
+    "tray": { "mirror": 2, "splitter": 1 },
+    "emitter": { "row": 6, "col": 0, "dir": "E" },
+    "receiver": { "row": 1, "col": 7 },
+    "coins": [
+      { "id": "c1", "row": 6, "col": 2 },
+      { "id": "c2", "row": 6, "col": 5 },
+      { "id": "c3", "row": 3, "col": 4 }
+    ],
+    "walls": [
+      { "row": 6, "col": 6 },
+      { "row": 4, "col": 2 },
+      { "row": 2, "col": 5 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 15,
+    "date": "2026-12-09",
+    "title": "Diffraction Fan",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 3, "splitter": 1, "grating": 1 },
+    "emitter": { "row": 4, "col": 0, "dir": "E", "color": "white" },
+    "receivers": [
+      { "id": "r-white", "row": 4, "col": 7, "color": "white" },
+      { "id": "r-red", "row": 6, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 1, "col": 7, "color": "blue" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 0, "col": 3 },
+      { "row": 7, "col": 3 },
+      { "row": 2, "col": 5 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 16,
+    "date": "2026-12-10",
+    "title": "Halcyon Prism",
+    "gridSize": 8,
+    "par": 4,
+    "tray": { "mirror": 2, "splitter": 3 },
+    "emitter": { "row": 0, "col": 3, "dir": "S", "color": "white" },
+    "receivers": [
+      { "id": "r-red", "row": 7, "col": 3, "color": "red" },
+      { "id": "r-blue", "row": 7, "col": 5, "color": "blue" },
+      { "id": "r-purple", "row": 2, "col": 7, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 2, "col": 1 },
+      { "row": 5, "col": 6 }
+    ],
+    "windows": [
+      { "row": 4, "col": 5, "kind": "bridge" }
+    ],
+    "combiners": [
+      { "row": 2, "col": 6, "dir": "E" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 17,
+    "date": "2026-12-11",
+    "title": "Lunar Retroreflector",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 1, "retro": 1 },
+    "emitter": { "row": 0, "col": 2, "dir": "S" },
+    "receiver": { "row": 7, "col": 0 },
+    "coins": [
+      { "id": "c1", "row": 4, "col": 5 },
+      { "id": "c2", "row": 2, "col": 2 },
+      { "id": "c3", "row": 6, "col": 2 }
+    ],
+    "walls": [
+      { "row": 3, "col": 5 },
+      { "row": 3, "col": 6 },
+      { "row": 4, "col": 7 },
+      { "row": 5, "col": 5 },
+      { "row": 5, "col": 6 },
+      { "row": 7, "col": 2 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 18,
+    "date": "2026-12-12",
+    "title": "Silvered Parallax",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 3 },
+    "emitters": [
+      { "row": 7, "col": 0, "dir": "E", "color": "red" },
+      { "row": 0, "col": 2, "dir": "S", "color": "blue" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 7, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 5, "col": 0, "color": "blue" },
+      { "id": "r-purple", "row": 0, "col": 6, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 6, "col": 2 },
+      { "row": 4, "col": 4 },
+      { "row": 1, "col": 5 }
+    ],
+    "windows": [
+      { "row": 5, "col": 1, "kind": "polarizer-h" }
+    ],
+    "combiners": [
+      { "row": 3, "col": 6, "dir": "N" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 19,
+    "date": "2026-12-13",
+    "title": "Triple Order Spectrum",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 0, "dichroic": 1, "grating": 1 },
+    "emitter": { "row": 0, "col": 4, "dir": "S", "color": "white" },
+    "receivers": [
+      { "id": "r-white", "row": 7, "col": 4, "color": "white" },
+      { "id": "r-red", "row": 3, "col": 0, "color": "red" },
+      { "id": "r-blue", "row": 6, "col": 7, "color": "blue" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 3, "col": 7 },
+      { "row": 5, "col": 2 },
+      { "row": 6, "col": 1 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 20,
+    "date": "2026-12-14",
+    "title": "Crown of Glass",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 4, "splitter": 0 },
+    "emitter": { "row": 1, "col": 1, "dir": "S" },
+    "receiver": { "row": 1, "col": 6 },
+    "coins": [
+      { "id": "c1", "row": 4, "col": 1 },
+      { "id": "c2", "row": 6, "col": 3 },
+      { "id": "c3", "row": 2, "col": 5 }
+    ],
+    "walls": [
+      { "row": 7, "col": 1 },
+      { "row": 4, "col": 3 },
+      { "row": 6, "col": 5 },
+      { "row": 6, "col": 7 }
+    ],
+    "fixedMirrors": [
+      { "row": 2, "col": 6, "orientation": "/" }
+    ]
+  },
+  {
+    "id": 21,
+    "date": "2026-12-15",
+    "title": "Catadioptric Vault",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 1, "splitter": 1, "dichroic": 1, "retro": 1 },
+    "emitters": [
+      { "row": 2, "col": 0, "dir": "E", "color": "white" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 2, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 6, "col": 1, "color": "blue" }
+    ],
+    "coins": [
+      { "id": "c1", "row": 2, "col": 5, "color": "red" },
+      { "id": "c2", "row": 6, "col": 4, "color": "blue" }
+    ],
+    "walls": [
+      { "row": 0, "col": 4 },
+      { "row": 4, "col": 2 },
+      { "row": 6, "col": 7 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 22,
+    "date": "2026-12-16",
+    "title": "Orrery Vault",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 3 },
+    "emitters": [
+      { "row": 0, "col": 6, "dir": "S", "color": "blue" },
+      { "row": 5, "col": 0, "dir": "E", "color": "red" }
+    ],
+    "receivers": [
+      { "id": "r-blue", "row": 7, "col": 6, "color": "blue" },
+      { "id": "r-red", "row": 5, "col": 7, "color": "red" },
+      { "id": "r-purple", "row": 1, "col": 2, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 4, "col": 2 },
+      { "row": 6, "col": 4 }
+    ],
+    "windows": [
+      { "row": 5, "col": 6, "kind": "bridge" }
+    ],
+    "combiners": [
+      { "row": 2, "col": 2, "dir": "N" }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 23,
+    "date": "2026-12-17",
+    "title": "Solstice Array",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 3, "splitter": 2 },
+    "emitter": { "row": 7, "col": 3, "dir": "N" },
+    "receiver": { "row": 3, "col": 7 },
+    "coins": [
+      { "id": "c1", "row": 5, "col": 3 },
+      { "id": "c2", "row": 1, "col": 3 },
+      { "id": "c3", "row": 5, "col": 6 }
+    ],
+    "walls": [
+      { "row": 0, "col": 3 },
+      { "row": 3, "col": 5 },
+      { "row": 6, "col": 6 }
+    ],
+    "fixedMirrors": [
+      { "row": 1, "col": 7, "orientation": "\\" }
+    ]
+  },
+  {
+    "id": 24,
+    "date": "2026-12-18",
+    "title": "Observatory Symphony",
+    "gridSize": 8,
+    "par": 3,
+    "tray": { "mirror": 2, "splitter": 0, "dichroic": 1, "grating": 1, "retro": 1 },
+    "emitter": { "row": 3, "col": 0, "dir": "E", "color": "white" },
+    "receivers": [
+      { "id": "r-white", "row": 3, "col": 7, "color": "white" },
+      { "id": "r-red", "row": 6, "col": 7, "color": "red" },
+      { "id": "r-blue", "row": 0, "col": 3, "color": "blue" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 2, "col": 3 },
+      { "row": 0, "col": 4 },
+      { "row": 0, "col": 5 },
+      { "row": 2, "col": 6 },
+      { "row": 1, "col": 2 }
+    ],
+    "fixedMirrors": []
+  },
+  {
+    "id": 25,
+    "date": "2026-12-19",
+    "title": "Grand Observatory",
+    "gridSize": 8,
+    "par": 4,
+    "tray": { "mirror": 2, "splitter": 3 },
+    "emitters": [
+      { "row": 0, "col": 1, "dir": "S", "color": "white" }
+    ],
+    "receivers": [
+      { "id": "r-red", "row": 7, "col": 1, "color": "red" },
+      { "id": "r-blue", "row": 2, "col": 7, "color": "blue" },
+      { "id": "r-purple", "row": 7, "col": 5, "color": "purple" }
+    ],
+    "coins": [],
+    "walls": [
+      { "row": 4, "col": 4 },
+      { "row": 1, "col": 5 }
+    ],
+    "windows": [
+      { "row": 2, "col": 5, "kind": "filter-blue" },
+      { "row": 6, "col": 3, "kind": "polarizer-h" }
+    ],
+    "combiners": [
+      { "row": 6, "col": 5, "dir": "S" }
+    ],
+    "fixedMirrors": []
+  }
+]

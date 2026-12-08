@@ -1,0 +1,35 @@
+{
+  "name": "the-daily-prism",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "devvit playtest",
+    "dev:local": "vite --port 5179 --strictPort",
+    "build": "tsc -b && vite build",
+    "deploy": "devvit upload",
+    "launch": "devvit publish",
+    "test": "vitest run",
+    "verify:puzzles": "tsx scripts/verifyPuzzles.ts"
+  },
+  "dependencies": {
+    "@devvit/web": "0.15.6",
+    "express": "^5.2.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@devvit/start": "0.15.6",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "devvit": "0.15.6",
+    "tsx": "^4.19.3",
+    "typescript": "~5.7.2",
+    "vite": "^7.3.5",
+    "vitest": "^3.0.5"
+  },
+  "license": "BSD-3-Clause"
+}
